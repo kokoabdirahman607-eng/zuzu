@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Order | SOMSNACKS</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/styles.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<h1>SOMSNACKS</h1>
+</div>
+
+<nav>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="products.html">Products</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="order.html" class="active">Order</a></li>
+<li><a href="help.html">Help</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<section class="page-title">
+
+<h2>Place Your Order</h2>
+
+<p>Fill out the form below to order your favorite peanut products.</p>
+
+</section>
+
+<section class="booking">
+
+<form>
+
+<fieldset>
+
+<legend>Customer Order Form</legend>
+
+<label>Full Name</label>
+<input type="text" placeholder="Enter your full name" required>
+
+<label>Email Address</label>
+<input type="email" placeholder="Enter your email" required>
+
+<label>Password</label>
+<input type="password" placeholder="Create password" minlength="6" required>
+
+<label>Phone Number</label>
+<input type="tel" placeholder="61XXXXXXX" pattern="[0-9]{9}" required>
+
+<label>Select Product</label>
+
+<select required>
+
+<option value="">Choose Product</option>
+
+<option>Roasted Peanuts</option>
+
+<option>Salted Peanuts</option>
+
+<option>Spicy Peanuts</option>
+
+<option>Peanut Butter</option>
+
+<option>Honey Peanuts</option>
+
+<option>Mixed Nuts</option>
+
+</select>
+
+<label>Quantity (KG)</label>
+
+<input type="number" min="1" max="100" required>
+
+<label>Delivery Date</label>
+
+<input type="date" required>
+
+<h3>Payment Method</h3>
+
+<input type="radio" name="payment">
+<label>Cash</label><br>
+
+<input type="radio" name="payment">
+<label>EVC Plus</label><br>
+
+<input type="radio" name="payment">
+<label>Premier Bank</label>
+
+<br><br>
+
+<h3>Delivery Option</h3>
+
+<input type="checkbox">
+<label>Home Delivery</label><br>
+
+<input type="checkbox">
+<label>Store Pickup</label>
+
+<br><br>
+
+<label>Delivery Address</label>
+
+<textarea rows="5" placeholder="Enter your address"></textarea>
+
+<label>Additional Notes</label>
+
+<textarea rows="4" placeholder="Write your message here..."></textarea>
+
+<input type="submit" value="Place Order">
+
+</fieldset>
+
+</form>
+
+</section>
+
+<footer>
+
+<p>
+
+© 2026 SOMSNACKS | Premium Peanut Products
+
+</p>
+
+</footer>
+
+</body>
+</html>

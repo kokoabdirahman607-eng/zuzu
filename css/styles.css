@@ -1,0 +1,671 @@
+/* =========================
+   SOMSNACKS - styles.css
+========================= */
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* Reset */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* Variables */
+
+:root{
+
+    --primary:#8B4513;
+    --secondary:#D4A017;
+    --light:#FFF8F0;
+    --dark:#222;
+    --white:#ffffff;
+
+}
+
+/* Body */
+
+body{
+
+    font-family:'Poppins',sans-serif;
+    background:var(--light);
+    color:var(--dark);
+    line-height:1.7;
+
+}
+
+/* Header */
+
+header{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:var(--primary);
+    padding:15px 8%;
+    position:sticky;
+    top:0;
+    z-index:1000;
+
+}
+
+/* Logo */
+
+.logo h1{
+
+    color:var(--white);
+    font-size:30px;
+    font-weight:700;
+
+}
+
+/* Navigation */
+
+nav ul{
+
+    display:flex;
+    list-style:none;
+
+}
+
+nav ul li{
+
+    margin-left:25px;
+
+}
+
+nav ul li a{
+
+    text-decoration:none;
+    color:var(--white);
+    font-weight:600;
+    transition:0.4s;
+
+}
+
+nav ul li a:hover{
+
+    color:var(--secondary);
+
+}
+
+.active{
+
+    color:var(--secondary);
+
+}
+
+/* Hero Section */
+
+.hero{
+
+    height:90vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+    url("../images/hero.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+}
+
+.hero-text{
+
+    width:700px;
+
+}
+
+.hero-text h2{
+
+    color:white;
+
+    font-size:55px;
+
+    margin-bottom:20px;
+
+}
+
+.hero-text p{
+
+    color:white;
+
+    font-size:18px;
+
+    margin-bottom:30px;
+
+}
+
+.btn{
+
+    display:inline-block;
+
+    background:var(--secondary);
+
+    color:white;
+
+    text-decoration:none;
+
+    padding:14px 35px;
+
+    border-radius:8px;
+
+    transition:0.4s;
+
+}
+
+.btn:hover{
+
+    background:var(--primary);
+
+}
+
+/* Sections */
+
+section{
+
+    padding:70px 8%;
+
+}
+
+.page-title{
+
+    text-align:center;
+
+}
+
+.page-title h2{
+
+    color:var(--primary);
+
+    font-size:40px;
+
+}
+
+.page-title p{
+
+    margin-top:10px;
+
+    font-size:18px;
+
+}
+/* =========================
+   ABOUT SECTION
+========================= */
+
+.about-home,
+.about-container{
+    text-align:center;
+}
+
+.about-home h2,
+.about-container h2{
+    color:var(--primary);
+    font-size:40px;
+    margin-bottom:20px;
+}
+
+.about-home p{
+    width:80%;
+    margin:auto;
+    font-size:18px;
+}
+
+.about-container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+}
+
+.about-box{
+
+    width:320px;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+    transition:.4s;
+
+}
+
+.about-box:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.about-box h3{
+
+    color:var(--primary);
+    margin-bottom:15px;
+
+}
+
+/* =========================
+   FEATURED PRODUCTS
+========================= */
+
+.featured{
+
+    text-align:center;
+
+}
+
+.featured h2{
+
+    color:var(--primary);
+    font-size:40px;
+    margin-bottom:30px;
+
+}
+
+.food-container{
+
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+
+}
+
+.food-card{
+
+    width:280px;
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+    transition:.4s;
+
+}
+
+.food-card:hover{
+
+    transform:scale(1.05);
+
+}
+
+.food-card img{
+
+    width:100%;
+    height:220px;
+    object-fit:cover;
+
+}
+
+.food-card h3{
+
+    color:var(--primary);
+    margin:15px 0;
+
+}
+
+.food-card p{
+
+    padding:0 15px 20px;
+
+}
+
+/* =========================
+   SERVICES
+========================= */
+
+.services{
+
+    text-align:center;
+
+}
+
+.services h2{
+
+    color:var(--primary);
+    margin-bottom:30px;
+
+}
+
+.service-container{
+
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+
+}
+
+.card{
+
+    width:280px;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+    transition:.4s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.card h3{
+
+    color:var(--primary);
+    margin-bottom:15px;
+
+}
+
+/* =========================
+   REVIEWS
+========================= */
+
+.reviews{
+
+    text-align:center;
+
+}
+
+.review-box{
+
+    max-width:700px;
+    margin:auto;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+
+}
+
+/* =========================
+   GALLERY
+========================= */
+
+.gallery{
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+
+}
+
+.gallery-item{
+
+    overflow:hidden;
+    border-radius:15px;
+
+}
+
+.gallery-item img{
+
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    transition:.5s;
+
+}
+
+.gallery-item:hover img{
+
+    transform:scale(1.1);
+
+}
+/* =========================
+   PRODUCT TABLE
+========================= */
+
+.price-table{
+    text-align:center;
+}
+
+.price-table h2{
+    color:var(--primary);
+    margin-bottom:25px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:#fff;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+caption{
+    font-size:22px;
+    font-weight:bold;
+    color:var(--primary);
+    margin-bottom:15px;
+}
+
+th,td{
+    border:1px solid #ddd;
+    padding:15px;
+    text-align:center;
+}
+
+th{
+    background:var(--primary);
+    color:#fff;
+}
+
+tbody tr:nth-child(even){
+    background:#f8f8f8;
+}
+
+tbody tr:hover{
+    background:#ffe8b0;
+}
+
+tfoot td{
+    background:var(--secondary);
+    color:#fff;
+    font-weight:bold;
+}
+
+/* =========================
+   ORDER FORM
+========================= */
+
+.booking form{
+    width:700px;
+    max-width:100%;
+    margin:auto;
+    background:#fff;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+fieldset{
+    border:2px solid var(--secondary);
+    padding:20px;
+}
+
+legend{
+    color:var(--primary);
+    font-size:22px;
+    font-weight:bold;
+}
+
+label{
+    display:block;
+    margin-top:15px;
+    font-weight:600;
+}
+
+input,
+select,
+textarea{
+    width:100%;
+    padding:12px;
+    margin-top:8px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:16px;
+}
+
+input[type="radio"],
+input[type="checkbox"]{
+    width:auto;
+    margin-right:8px;
+}
+
+input[type="submit"]{
+    background:var(--primary);
+    color:#fff;
+    border:none;
+    cursor:pointer;
+    font-size:18px;
+    transition:.4s;
+}
+
+input[type="submit"]:hover{
+    background:var(--secondary);
+}
+
+/* =========================
+   FAQ
+========================= */
+
+.faq{
+    text-align:center;
+}
+
+.faq h2{
+    color:var(--primary);
+    margin-bottom:30px;
+}
+
+.faq-box{
+    background:#fff;
+    margin:20px auto;
+    max-width:800px;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+.faq-box h3{
+    color:var(--primary);
+    margin-bottom:10px;
+}
+
+/* =========================
+   CONTACT
+========================= */
+
+.contact-info{
+    text-align:center;
+}
+
+.contact-info h2{
+    color:var(--primary);
+    margin-bottom:20px;
+}
+
+.contact-info p{
+    margin:10px 0;
+    font-size:18px;
+}
+
+/* =========================
+   MAP & VIDEO
+========================= */
+
+iframe,
+video{
+    width:100%;
+    border-radius:12px;
+    margin-top:20px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    background:var(--primary);
+    color:#fff;
+    text-align:center;
+    padding:25px;
+    margin-top:50px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:768px){
+
+header{
+    flex-direction:column;
+    padding:20px;
+}
+
+nav ul{
+    flex-direction:column;
+    text-align:center;
+}
+
+nav ul li{
+    margin:10px 0;
+}
+
+.hero{
+    height:70vh;
+}
+
+.hero-text{
+    width:90%;
+}
+
+.hero-text h2{
+    font-size:35px;
+}
+
+.hero-text p{
+    font-size:16px;
+}
+
+.about-container,
+.food-container,
+.service-container,
+.choose-container{
+    flex-direction:column;
+    align-items:center;
+}
+
+.card,
+.food-card,
+.about-box{
+    width:100%;
+}
+
+table{
+    font-size:14px;
+}
+
+.booking form{
+    width:100%;
+}
+
+.page-title h2{
+    font-size:30px;
+}
+
+footer{
+    font-size:14px;
+}
+
+}
